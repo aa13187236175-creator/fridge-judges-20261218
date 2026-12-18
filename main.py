@@ -4,7 +4,7 @@ from pathlib import Path
 
 LINE = (
     "Fourth visit tonight and you still picked the leftover rice? Bold. "
-    "The light and I have started taking bets, and the cheese is winning."
+    "The light and I take bets on you now, and the cheese is winning."
 )
 
 
